@@ -8,6 +8,7 @@
 - ✅ 1019-squares-of-a-sorted-array
 - ✅ 1078-remove-outermost-parentheses
 - ✅ 11-container-with-most-water
+- ✅ 1127-last-stone-weight
 - ✅ 1128-remove-all-adjacent-duplicates-in-string
 - ✅ 1159-smallest-subsequence-of-distinct-characters
 - ✅ 121-best-time-to-buy-and-sell-stock
@@ -142,6 +143,6 @@
 
 ---
 
-**Total Problems Solved:** 137
+**Total Problems Solved:** 138
 
-Last Updated: Fri Dec 11 09:31:53 UTC 2026
+Last Updated: Fri Dec 11 11:21:14 UTC 2026
