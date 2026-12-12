@@ -90,6 +90,7 @@
 - ✅ 34-find-first-and-last-position-of-element-in-sorted-array
 - ✅ 344-reverse-string
 - ✅ 345-reverse-vowels-of-a-string
+- ✅ 347-top-k-frequent-elements
 - ✅ 35-search-insert-position
 - ✅ 3626-smallest-divisible-digit-product-i
 - ✅ 383-ransom-note
@@ -145,6 +146,6 @@
 
 ---
 
-**Total Problems Solved:** 140
+**Total Problems Solved:** 141
 
-Last Updated: Sat Dec 12 11:13:26 UTC 2026
+Last Updated: Sat Dec 12 12:41:07 UTC 2026
