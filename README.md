@@ -5,6 +5,7 @@
 - ✅ 1-two-sum
 - ✅ 100-same-tree
 - ✅ 1013-fibonacci-number
+- ✅ 1014-k-closest-points-to-origin
 - ✅ 1019-squares-of-a-sorted-array
 - ✅ 1078-remove-outermost-parentheses
 - ✅ 11-container-with-most-water
@@ -143,6 +144,6 @@
 
 ---
 
-**Total Problems Solved:** 138
+**Total Problems Solved:** 139
 
-Last Updated: Fri Dec 11 11:21:14 UTC 2026
+Last Updated: Sat Dec 12 06:18:59 UTC 2026
