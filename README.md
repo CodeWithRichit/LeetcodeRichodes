@@ -106,6 +106,7 @@
 - ✅ 4107-find-missing-elements
 - ✅ 42-trapping-rain-water
 - ✅ 424-longest-repeating-character-replacement
+- ✅ 4275-traffic-signal-color
 - ✅ 443-string-compression
 - ✅ 445-add-two-numbers-ii
 - ✅ 448-find-all-numbers-disappeared-in-an-array
@@ -148,6 +149,6 @@
 
 ---
 
-**Total Problems Solved:** 143
+**Total Problems Solved:** 144
 
-Last Updated: Sun Dec 27 02:48:55 UTC 2026
+Last Updated: Sun Dec 27 03:32:06 UTC 2026
